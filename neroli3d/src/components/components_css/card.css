@@ -1,4 +1,5 @@
 .card{
+    position: relative;
     border: 5px solid #8e8e8e;
     display: flex;
     flex-direction: column;
@@ -11,6 +12,17 @@
     width: 200px;
     min-height: 370px;
     padding: 16px;
+}
+
+.card > .button-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.card:has(> .button-card:focus-visible) {
+    outline: 3px solid #4f4928;
+    outline-offset: 3px;
 }
 
 .card-image{

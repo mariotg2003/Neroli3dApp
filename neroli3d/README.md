@@ -1,4 +1,20 @@
-# React + TypeScript + Vite
+# Neroli3D
+
+## Fotos de productos
+
+Las imágenes de cada producto están en su carpeta dentro de `src/assets/catalog_img/`. Para añadir fotos al carrusel, copia los archivos en la carpeta correspondiente (`estampitas`, `pines`, `neropops`, `celebraciones`, `nerolamparas`, `neronazarenos` o `coleccionismo`) y vuelve a compilar y desplegar la aplicación.
+
+Se admiten archivos `.webp`, `.jpg`, `.jpeg`, `.png` y `.avif` en minúsculas. La imagen existente con el nombre de la carpeta, por ejemplo `pines/pines.webp`, se mantiene como portada; las demás aparecen después, ordenadas por nombre. Si solo hay una imagen, las flechas se muestran desactivadas.
+
+## Desarrollo
+
+```sh
+npm run neroli
+npm run build
+npm test
+```
+
+## React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
