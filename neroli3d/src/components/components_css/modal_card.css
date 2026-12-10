@@ -1,5 +1,6 @@
 .content{
     position: fixed;
+    z-index: 21;
     width: 80%;
     max-width: 1100px;
     max-height: 90vh;
@@ -50,8 +51,12 @@
 
 .modal-img{
     flex: 1 1 50%;
+    min-width: 0;
+    min-height: 0;
     order: 1;
     display: flex;
+    flex-direction: column;
+    gap: 12px;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
@@ -59,15 +64,47 @@
 
 .catalog-img{
     max-width: 100%;
-    max-height: 100%;
+    max-height: calc(100% - 56px);
     height: auto;
     object-fit: contain;
     border-radius: 4px;
 }
 
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex: none;
+    font-size: 0.9rem;
+}
+
+.carousel-button {
+    width: 44px;
+    height: 44px;
+    border: 2px solid #8e8e8e;
+    border-radius: 50%;
+    background: #afa48f;
+    color: #24220f;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.carousel-button:focus-visible {
+    outline: 3px solid #4f4928;
+    outline-offset: 3px;
+}
+
+.carousel-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
 .back{
     background-color: rgba(0,0,0,0.5);
     position: fixed;
+    z-index: 20;
     inset: 0;
 }
 
